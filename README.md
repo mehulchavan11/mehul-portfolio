@@ -25,7 +25,7 @@ https://www.linkedin.com/in/mehul-chavan11/
 
 ### Mobile Responsive Design
 
-![Portfolio Mobile](public/screenshots/portfolio-mobile.jpeg)
+![Portfolio Mobile](public/screenshots/portfolio-mobile.png)
 
 ---
 
